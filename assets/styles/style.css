@@ -1,0 +1,435 @@
+@font-face {
+	font-family: IRANSans;
+	font-style: normal;
+	font-weight: normal;
+	src: url('../fonts/eot/IRANSansWeb.eot');
+	src: url('../fonts/eot/IRANSansWeb.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+		 url('../fonts/woff2/IRANSansWeb.woff2') format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+		 url('../fonts/woff/IRANSansWeb.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url('../fonts/ttf/IRANSansWeb.ttf') format('truetype');
+}
+*{
+	font-family:IRANSans ;
+	box-sizing: border-box;
+	scroll-behavior: smooth;
+}
+
+a{
+	text-decoration: none;
+}
+
+.img-brand{
+	width: 96px;
+	height: 96px;
+}
+.rounded-10{
+	border-radius: 20px;
+}
+#nav-album-top{	
+	font-size: 14px;			
+}
+#nav-album-top i{
+	font-size: 22px;
+	color: #232440;		
+}
+#nav-album-top>a{				
+	margin-right: 15px;
+	width: max-content;	
+	text-decoration: none;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0;
+
+}
+
+#nav-album-top>a:first-child span{
+	width: 20px ;
+	height: 20px;
+	text-align: center;
+	line-height: 20px;
+	color: #00867d;
+}
+#navbar-nav-album a{
+	color: #ffffff;
+	transition: 300ms;
+	font-size: 0.95em;
+	margin-right: 60px;
+	padding: 16px 0;
+}
+#navbar-nav-album a:hover{
+	color: #aea6d1;
+}
+#div-right-section-one{
+	width: 22%;
+	height: 406px;	
+}
+#div-right-section-one li{
+	border: none !important;
+}
+#div-right-section-one a{
+	display: block;
+	text-decoration: none;
+	color: #5d5c5c;	
+	margin: 10px 0;	
+}
+.card-section-three{
+	width: 45%;	
+	margin: 0 auto;
+	border: none;
+	background-color: #ffffff !important;
+}
+
+.buy-card-section-three{
+	background-color: #ffffff;
+	width: 100%;
+	height: 19%;
+	position: absolute;
+	bottom:0;
+	right:0;
+	display: flex;	
+	justify-content: center;
+	align-items: center;
+	opacity: 0;
+	transition: 200ms;
+}
+.buy-card-section-three a{
+	margin: 0 7px;	
+	text-decoration: none;
+	color: #5f5f5f;	
+	padding: 5px;
+	width: 30px;
+	height: 30px;
+	text-align: center;
+	line-height: 30px;
+	font-size: 18px;
+	transition: 200ms
+}
+.buy-card-section-three a:first-child{
+	width: 115px;
+	height: 30px;
+	font-size: 14px;	
+	line-height: 20px;
+	padding: 5px 8px;
+}
+.buy-card-section-three a:hover{
+	background-color: #dfe3ec !important;
+}
+.card-section-three:hover div:last-child{	
+	opacity: 100;
+}
+.compare{
+	opacity: 0;
+	background: #615c80;
+	width: 90px;	
+	position: absolute;
+	top: 30%;
+	right: 35%;
+	text-align: center;
+	transition: 200ms;
+}
+.card-section-three>a:hover .compare{
+	opacity: 100;
+}
+.nav-link-section-three{
+	color: #474747;
+	transition: 400ms;
+	font-size: 16px;	
+	margin: 0 0.2%;
+	width: 19%;
+}
+.nav-link-section-three:hover{
+	background-color: #625c80;
+	color: #ffffff;
+}
+.nav-item-section-4{
+	padding: 8px;
+	border-radius: 10px;
+	font-size: 13px;
+	color: #292929;
+	transition: 200ms;
+}
+.nav-item-section-4:hover{
+	background-color: #ffffff;
+	font-weight: bold;
+	font-size: 13.2px;
+}
+#btn-section-4{
+	background-color: #e8ecef;
+	color: #000;
+	font-size: 13px;
+	width: 100%;
+	height: 80%;	
+	transition: 200ms;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+#btn-section-4:hover{
+	background-color: #000000;
+	color: #ffffff;
+}
+#angle-album-section-4{
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
+#angle-album-section-4 i{
+	background-color: #e8ecef;
+	font-size: 10px;
+	padding: 3px 5px;
+	border-radius: 5px;
+	color: #ffffff;
+}
+.card-section-5{
+	width: 32%;
+	border: none;
+	background-color: #ffffff !important;
+}
+.card-section-5>a:hover .compare{
+	opacity: 100;
+}
+.buy-card-section-5{
+	background-color: #ffffff;
+	height: 18%;
+	width: 100%;
+	position: absolute;
+	bottom: -18%;
+	right: 0;	
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	transition: 500ms;
+}
+.buy-card-section-5 a{	
+	background-color: #00867d;
+	display: inline-block;
+	width: 30px;
+	height: 30px;
+	text-align: center;
+	line-height: 35px;
+	margin: 0 2%;	
+	
+}
+.buy-card-section-5 i{
+	background-color: #625c80;
+	color: #ffffff;
+	border-radius: 50%;
+	transition: 300ms;
+	font-size: 18px;
+	display: inline-block;
+	width: 100%;
+	height: 100%;	
+}
+.buy-card-section-5 a:hover i{
+	background-color: #ffffff;
+	color: #625c80;
+}
+.card-section-5:hover>div:last-child{
+	transform: translateY(-100%);
+} 
+#row-section-6{
+	padding: 100px 5px 30px 5px;
+}
+#row-section-6::before{
+	content: "";
+	width: 100%;
+	height: 420px;
+	background-image: url(../images/bg-05.png);
+	background-size: cover;
+	background-position: center;
+	position: absolute;
+	top: 58px;
+	right: 0;		
+	background-color: #0D410A;
+}
+#row-section-6::after{
+	content: "";
+	width: 340px;
+    height: 69px;
+	background-image: url(../images/shape-05.png);
+	background-size: cover;
+	background-position: center;
+	position: absolute;
+	top: 58px;
+	left: 13%;	
+}
+#h2-section-7{
+	color: #393d48;
+	position: relative;	
+}
+
+#h2-section-7::after{
+	content: "";
+	width: 30px;
+	height: 2%;
+	background-color: #5a5b5d;
+	position: absolute;
+	bottom: 0;
+	right: 48.8%;	
+}
+.btn-section-7{
+	all: unset;
+	display: block;
+	margin: 0 auto;
+	background-color: #0c4109;
+	color: #ffffff;
+	padding: 8px 23px;
+	font-size: 15px;
+}
+.label-section-7{
+	background-color:#625c80 ;
+	padding: 15px 15px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.h3-section-7{
+	font-size: 17px;
+	font-weight: bold;
+	margin: 20px 0 15px 0;
+	color: #2d365d;
+	transition: 200ms;		
+}
+.h3-section-7::before{
+	content: "";
+	display: inline-block;
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	border: 3px solid #625c80;
+	margin-left: 10px;
+}
+.h3-section-7:hover{
+	color: #625c80 ;
+}
+.p-section-7{
+	font-size: 13.5px;
+    line-height: 24px;
+    color: #939aa4;
+    height: 44px;
+    overflow: hidden;
+}
+#angle-scroll{
+	display: block;
+	line-height: 60px;
+	text-align: center;
+	width: 55px; 
+	height: 55px;
+	border-radius: 50%;
+	background-color: #625c81;
+	margin: 0px auto 30px auto;
+}
+#last-container{
+	background-color: #625c80;
+	height: 76px;
+	border-radius: 50px 50px 0 0 ;
+}
+.social-icon-footer i{
+	display: inline-block;
+	width: 40px;
+	height: 40px;
+	font-size: 20px;
+	text-align: center;
+	line-height: 45px;
+	border-radius: 50%;
+	background-color: #f8f9fb;
+	color: #dbe1e6;
+}
+#clock-footer i{
+	display: inline-block;
+	background-color: #625c81;
+	color: #ffffff;
+	border-radius: 50%;
+	width: 42px;
+	height: 42px;
+	font-size: 20px;
+	line-height: 47px;
+	text-align: center;
+}
+.p-footer{
+	font-size: 14.5px;
+	color: #5f5f5f;
+	text-align: justify;
+}
+#ul-footer{	
+	padding-right: 10px !important;
+	list-style: none;	
+}
+#ul-footer li{
+	position: relative;
+	margin-bottom: 15px;	
+}
+#ul-footer li::before{
+	content: "";
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	background-color: #d8dcdf;
+	position: absolute;
+	top: 43%;
+	right: 0;
+}
+#ul-footer a{
+	display: inline-block;
+	margin-right: 15px;
+	color: #202021;
+	font-size: 14.5px;
+}
+#btn-footer{
+	background-color: #625c81;
+	color: #ffffff;
+	transition: 300ms;
+	padding: 12px 29px;
+}
+#btn-footer:hover{
+	background-color: #2d365d;
+}
+#input-email::placeholder{
+	text-align: right;
+	font-size: 14px;	
+}
+@media only screen and (min-width: 768px){
+	.card-section-three{ width: 22%; border-radius: 10% !important;}
+	.nav-link-section-three{ width: 10% !important;}
+	#nav-album-top>a:first-child{background-image: url(../images/bg-cart-fourteen.png);}
+	#nav-album-top>a{
+	background-color: #222342;
+	width: 52px;	
+	height: 70px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;	
+	padding: 5px 0;
+	
+}
+	#nav-album-top i{color: #ffffff;}	
+	#nav-album-top{
+		align-self: start;
+	}
+	#row-section-4{
+		border-radius: 50rem !important;
+	}
+	#btn-section-4{
+		width: 75%;
+	}
+	.card-section-5{
+	width: 23%;	
+}
+.buy-card-section-5 a{
+	width: 40px;
+	height: 40px;
+	line-height: 45px;	
+}
+.buy-card-section-5 i{
+	font-size: 22px;
+}
+#row-section-6::after{left: 37%;}
+#row-section-6::before{ border-radius: 1.8em;}
+}
+@media only screen and (min-width: 992px){
+	#col-1-footer{ width: 20% !important; padding-left: 0 !important;}
+}
+
